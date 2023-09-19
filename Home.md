@@ -10,9 +10,9 @@ The roles vary for each type of product and, for small project teams, folks will
 - Development Lead:
 - Architect:
 - Developers: Luis Ng Tang
-- DevOps lead:
-- Test Lead:
-- UX Designer: 
+- DevOps lead: Habib ur Rehman
+- Test Lead: Habib ur Rehman
+- UX Designer: Habib ur Rehman
 - Risk Management:
 - Requirements Engineer: Luis Ng Tang
 
