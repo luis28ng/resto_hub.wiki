@@ -7,9 +7,9 @@ This project aims to build a Restaurant management system that can be used by mu
 The roles vary for each type of product and, for small project teams, folks will serve multiple roles.  Provide first names of the individuals that will take on each role.  This is a list of common roles:
 - Project Lead: Luis Ng Tang
 - Project Manager: Luis Ng Tang
-- Development Lead:
-- Architect:
-- Developers: Luis Ng Tang
+- Development Lead: Nikhil Kumar G
+- Architect: Nikhil Kumar G
+- Developers: Luis Ng Tang, Nikhil Kumar G
 - DevOps lead: Habib ur Rehman
 - Test Lead: Habib ur Rehman
 - UX Designer: Habib ur Rehman
