@@ -15,6 +15,9 @@ The roles vary for each type of product and, for small project teams, folks will
 - UX Designer: Habib ur Rehman
 - Risk Management:
 - Requirements Engineer: Luis Ng Tang
+- Maintenance and Support: Jaiminkumar Bhupeshkumar Desai
+- Quality Assurance(QA) Tester: Jaiminkumar Bhupeshkumar Desai
+- Content Writer/Copy Writer: Jaiminkumar Bhupeshkumar Desai
 
 ## Communications Plan
 
