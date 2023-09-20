@@ -13,7 +13,7 @@ The roles vary for each type of product and, for small project teams, folks will
 - DevOps lead: Habib ur Rehman
 - Test Lead: Habib ur Rehman
 - UX Designer: Habib ur Rehman
-- Risk Management:
+- Risk Management: Ameya Sawant
 - Requirements Engineer: Luis Ng Tang
 - Maintenance and Support: Jaiminkumar Bhupeshkumar Desai
 - Quality Assurance(QA) Tester: Jaiminkumar Bhupeshkumar Desai
