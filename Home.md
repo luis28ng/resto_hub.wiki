@@ -21,6 +21,12 @@ The roles vary for each type of product and, for small project teams, folks will
 
 ## Communications Plan
 
+### Helpful Project Links:
+
+[Project Architecture](https://docs.google.com/document/d/1UV6ZEEMWLluxEVi6ojjbstWijOF7h52BKlwRYkRe4-M/edit)
+[Sprint 0 Planning](https://docs.google.com/document/d/1WQCcYTla6ZXxLZZ_iJVgH0YVNfkRV5KKXxCyC_TnA2U/edit)
+[DB Schema](https://docs.google.com/document/d/10pBUYMcmAnfI9Otl3SB5kEaF4toKHnwLrFDUat1LkDM/edit)
+
 ### Working team meetings
 These meetings form the core of the team’s collaboration and can be used for brainstorming, pair-programming, debugging, prototyping, internal reviews of each other’s work, etc.  Except for the weekly status meetings, these are done without the manager’s (the instructor) involvement.   Often it can be done by the team during the time of the scheduled class while other teams are having status meetings, but this may not be convenient if the team is a hybrid mix where some members are on campus while others are remote.
 
