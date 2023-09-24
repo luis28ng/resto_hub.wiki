@@ -9,14 +9,14 @@
 - yaml
 
 ## Tools
-**Backend Technologies:** Spring Boot, Postgres
-**Frontend Technologies:** React JS, Bootstrap/Tailwind for frontend components
-**Testing:** JUnit (Backend testing), Jest (Frontend testing), Selenium (Automation testing)
-**Project Management:** GitHub Issues/Projects
+**Backend Technologies:** Spring Boot, Postgres <br>
+**Frontend Technologies:** React JS, Bootstrap/Tailwind for frontend components <br>
+**Testing:** JUnit (Backend testing), Jest (Frontend testing), Selenium (Automation testing) <br>
+**Project Management:** GitHub Issues/Projects <br>
 
 ## Infrastructure
-**Cloud Hosting Service:** AWS
-**CI/CD Pipelines:** GitHub Actions
+**Cloud Hosting Service:** AWS <br>
+**CI/CD Pipelines:** GitHub Actions <br>
 
 # Solution Design
 ## Context View
