@@ -28,7 +28,7 @@ The roles vary for each type of product and, for small project teams, folks will
 [Sprint 0 Planning](https://docs.google.com/document/d/1WQCcYTla6ZXxLZZ_iJVgH0YVNfkRV5KKXxCyC_TnA2U/edit)
 <br>
 [DB Schema](https://docs.google.com/document/d/10pBUYMcmAnfI9Otl3SB5kEaF4toKHnwLrFDUat1LkDM/edit)
-</br>
+<br>
 [Presentation PPT](https://docs.google.com/presentation/d/1ovgUAD0qpTx3AgkxnBu6gIp3npSjQ70SFnV92pdR7aE/edit#slide=id.g280faa3b097_2_0)
 
 ### Working team meetings
