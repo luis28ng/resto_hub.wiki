@@ -20,6 +20,7 @@
 
 # Solution Design
 ## Context View
+![](https://github.com/luis28ng/resto_hub/blob/main/wiki_images/C4%20Model_%201.%20Context%20Diagram.pdf)
 ## Container View
 ## Component View
 ## Code View
