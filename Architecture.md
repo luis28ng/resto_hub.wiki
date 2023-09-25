@@ -19,6 +19,7 @@
 **CI/CD Pipelines:** GitHub Actions <br>
 
 # Solution Design
+![](https://github.com/luis28ng/resto_hub/blob/main/wiki_images/C4%20Model_%20Restaurant%20Management%20System.jpg)
 ## 1. Context View
 ![](https://github.com/luis28ng/resto_hub/blob/main/wiki_images/C4%20Model_%201.%20Context%20Diagram.jpg)
 ## 2. Container View
