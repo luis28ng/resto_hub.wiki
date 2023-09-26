@@ -1,4 +1,5 @@
 # Overview
+Our system looks to facilitate the customer’s experience, while also automating the restaurant's everyday activities. This system will facilitate the reservation system between the customer and the different restaurants affiliated with us. Our main goal is to transform the way restaurants operate and elevate the dining experience in the digital age. The restaurant’s affiliated with us will have an application that will help them with their everyday transactions, and will help manage their business in a more efficient way. While the customers will have access to see all the available restaurants in their area. 
 
 # Technology Stack
 ## Languages
