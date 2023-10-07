@@ -22,9 +22,9 @@ Our system looks to facilitate the customer’s experience, while also automatin
 # Solution Design
 ![](https://github.com/luis28ng/resto_hub/blob/main/wiki_images/C4%20Model_%20Restaurant%20Management%20System.jpeg)
 ## 1. Context View
-![](https://github.com/luis28ng/resto_hub/blob/main/wiki_images/C4%20Model_%201.%20Context%20Diagram.jpg)
+![](https://github.com/luis28ng/resto_hub/blob/main/wiki_images/C4%20Model_%201.%20Context%20Diagram.jpeg)
 ## 2. Container View
-![](https://github.com/luis28ng/resto_hub/blob/main/wiki_images/C4%20Model_%202.%20Container%20Diagram.jpg)
+![](https://github.com/luis28ng/resto_hub/blob/main/wiki_images/C4%20Model_%202.%20Container%20Diagram.jpeg)
 
 # Non-Functional Requirements
 
