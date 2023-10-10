@@ -19,15 +19,6 @@
 | Working (RAW) Navbar | ✅ | 100% |
 | React Project Set Up | ✅ | 100% |
 
-| Implementation of CI/CD pipeline Frontend | ✅ | 100%  |
-| Implementation of CI/CD pipeline Backend | ✅ | 100% |
-| Edit/delete a item or set as used | ✅ | 100% |
-| notify the user when an item is about to expire | ✅ | 100% |
-| Scan barcode  | ✅ | 100% |
-| Add expired item to a list | ✅ | 100% |
-| Estimate the expiration date based on the product category type | ✅ | 100% |
-| ... | ✅ | 100% |
-
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
