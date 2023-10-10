@@ -16,10 +16,11 @@
 |:--|:--|:-- |
 | LogIn Page | 🔶 | 40% |
 | Routing | ✅ | 100% |
-|React Project Set Up | ✅ | 100% |
+| Working (RAW) Navbar | ✅ | 100% |
+| React Project Set Up | ✅ | 100% |
+
 | Implementation of CI/CD pipeline Frontend | ✅ | 100%  |
 | Implementation of CI/CD pipeline Backend | ✅ | 100% |
-| LogIn Page | 🔶 | 40% |
 | Edit/delete a item or set as used | ✅ | 100% |
 | notify the user when an item is about to expire | ✅ | 100% |
 | Scan barcode  | ✅ | 100% |
