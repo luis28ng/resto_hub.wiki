@@ -14,9 +14,12 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
+| LogIn Page | 🔶 | 40% |
+| Routing | ✅ | 100% |
+|React Project Set Up | ✅ | 100% |
 | Implementation of CI/CD pipeline Frontend | ✅ | 100%  |
 | Implementation of CI/CD pipeline Backend | ✅ | 100% |
-| Sign Up / Sign In | ✅ | 100% |
+| LogIn Page | 🔶 | 40% |
 | Edit/delete a item or set as used | ✅ | 100% |
 | notify the user when an item is about to expire | ✅ | 100% |
 | Scan barcode  | ✅ | 100% |
@@ -39,9 +42,9 @@ The team will continue with the development of the expense report feature, writi
 
 ## Individual Team Member Status:
 
-* **Alice**: Working on the expense report feature. Writing unit testing.
+* **Luis**: Working the fronted, getting the routes to work, and created a raw login page.
     
-  **Next week:** Deploy the expense report and write automated testing.
+  **Next week:** Add data validation to the login inputs, and try to authenticate users input.
 
 * **Bob**: Bug solving and writing unit test.
 
@@ -65,7 +68,7 @@ The team will continue with the development of the expense report feature, writi
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (ALL) 04/15/2022
+* Working group meeting (ALL) 10/11/2023
 * Pair programming & debugging (Bob & Carlos) 04/17/2022
 
 ## Team Project Decisions:
