@@ -18,6 +18,9 @@
 | Routing | ✅ | 100% |
 | Working (RAW) Navbar | ✅ | 100% |
 | React Project Set Up | ✅ | 100% |
+| CI Pipeline for Spring backend | 🔶 | 90% |
+| Restaurants GET API for all Restaurants | ✅ | 100% |
+| AWS RDS PostgreSQL Environment Setup | ✅ | 100% |
 
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
@@ -38,9 +41,9 @@ The team will continue with the development of the expense report feature, writi
     
   **Next week:** Add data validation to the login inputs, and try to authenticate users input.
 
-* **Bob**: Bug solving and writing unit test.
+* **Habib**: Created AWS RDS Instance for Postgres DB; Created Restaurants GET API; Create CI Pipeline for Backend
 
-  **Next week:** Continue Writing unit tests and Bug fixing.
+  **Next week:** Wrap up Restaurant APIs; contribute to frontend/mockups; work on User Authentication
 
 * **Carlos**: Worked on the Enhancing the product detail gathering.
 
