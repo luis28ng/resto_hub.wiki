@@ -1,6 +1,6 @@
 # Project RestoHub Status Update
-## MID of Sprint 1
-## Date:  2023-10-04 - 2023-10-11
+# MID of Sprint 1
+# Date:  2023-10-04 - 2023-10-11
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
