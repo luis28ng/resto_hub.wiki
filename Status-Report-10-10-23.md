@@ -29,7 +29,7 @@
 The project is close to complete, only fixing bugs. Enhancement of the product detail gathering is completed. We will test everything on development and then we will deploy it in production and run the final test.
 
 ## Team Status Summary:
-The team will continue with the development of the expense report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
+The team will continue with the development of the customer and restaurant screens, creating the necessary APIs for them, Adding User Authentication and Authorization,  report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
 - Integration of expense report feature on the front end.
@@ -64,8 +64,11 @@ The team will continue with the development of the expense report feature, writi
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (ALL) 10/11/2023
-* Pair programming & debugging (Bob & Carlos) 04/17/2022
+* Working group meeting (ALL) 10/08/2023
+* Nikhil and Habib worked on creating entities using Spring JPA/Hibernate
+* Habib and Nikhil worked on Github secrets management in Backend repo for CI.
+* Nikhil, Luis and Habib discussed the backlog issues and upcoming individual tasks.
+
 
 ## Team Project Decisions:
 * No changes since last week
