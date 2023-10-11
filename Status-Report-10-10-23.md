@@ -26,7 +26,7 @@
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
-Done with project initial setup, got started with initial login screen, APIs and entities. 
+Done with project initial setup, got started with login screen, Restaurant APIs and entities. 
 
 ## Team Status Summary:
 The team will continue with the development of the customer and restaurant screens, creating the necessary APIs for them, Adding User Authentication and Authorization, finalizing the logic for making reservations and ordering food feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
