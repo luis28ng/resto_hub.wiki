@@ -64,7 +64,7 @@ The team will continue with the development of the customer and restaurant scree
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (ALL) 10/08/2023
+* Working group meeting (Luis, Nikhil & Habib) 10/08/2023
 * Nikhil and Habib worked on creating entities using Spring JPA/Hibernate
 * Habib and Nikhil worked on Github secrets management in Backend repo for CI.
 * Nikhil, Luis and Habib discussed the backlog issues and upcoming individual tasks.
