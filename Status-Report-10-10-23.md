@@ -52,16 +52,6 @@ The team will continue with the development of the customer and restaurant scree
 
   **Next week:**  Create Customer endpoints, run tests and figure the business logic for restaurant reservations and ordering food.
 
-* **Divyesh**: Manually testing the application.
-
-  **Next week:** Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the 
-                 application.
-
-* **Emol**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
-              features developed.
-
-  **Next week:** Trail of usability testing of the system. Updating final report.
-
 ## Past week team activities:
 
 Description of activities in the past week and who was involved
