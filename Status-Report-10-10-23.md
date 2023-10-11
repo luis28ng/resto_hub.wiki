@@ -29,11 +29,13 @@
 The project is close to complete, only fixing bugs. Enhancement of the product detail gathering is completed. We will test everything on development and then we will deploy it in production and run the final test.
 
 ## Team Status Summary:
-The team will continue with the development of the customer and restaurant screens, creating the necessary APIs for them, Adding User Authentication and Authorization,  report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
+The team will continue with the development of the customer and restaurant screens, creating the necessary APIs for them, Adding User Authentication and Authorization, finalizing the logic for making reservations and ordering food feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
-- Integration of expense report feature on the front end.
-- Writing unit tests.
+- Wrap up Login Screen
+- Get started with restaurant screen
+- Create APIs for login screen, user authentication and authorization
+- Add any necessary Restaurant APIs
 
 
 ## Individual Team Member Status:
