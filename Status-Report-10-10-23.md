@@ -45,9 +45,9 @@ The team will continue with the development of the expense report feature, writi
 
   **Next week:** Wrap up Restaurant APIs; contribute to frontend/mockups; work on User Authentication
 
-* **Carlos**: Worked on the Enhancing the product detail gathering.
+* **Nikhil**: Configured Backend with Postgres DB, Used Spring Data JPA/Hibernate to create entities and database tables, Created a backlog of issues, Modified architecture on wiki
 
-  **Next week:**  Continue Writing unit tests and deploy the Enhancing the product detail gathering endpoint on staging.
+  **Next week:**  Create Customer endpoints, run tests and figure the business logic for restaurant reservations and ordering food.
 
 * **Divyesh**: Manually testing the application.
 
