@@ -26,7 +26,7 @@
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
-The project is close to complete, only fixing bugs. Enhancement of the product detail gathering is completed. We will test everything on development and then we will deploy it in production and run the final test.
+Done with project initial setup, got started with initial login screen, APIs and entities. 
 
 ## Team Status Summary:
 The team will continue with the development of the customer and restaurant screens, creating the necessary APIs for them, Adding User Authentication and Authorization, finalizing the logic for making reservations and ordering food feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
