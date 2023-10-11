@@ -18,6 +18,7 @@
 | Routing | ✅ | 100% |
 | Working (RAW) Navbar | ✅ | 100% |
 | React Project Set Up | ✅ | 100% |
+| Configure Backend with Database | ✅ | 100% |
 | CI Pipeline for Spring backend | 🔶 | 90% |
 | Restaurants GET API for all Restaurants | ✅ | 100% |
 | AWS RDS PostgreSQL Environment Setup | ✅ | 100% |
