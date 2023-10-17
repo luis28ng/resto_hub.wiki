@@ -20,9 +20,10 @@
 | Restaurant manager view | 🔶 | 0% |
 | Bill pdf generator | 🔶 | 0% |
 | Payment page | 🔶 | 0% |
-| HomePage | 🔶 | 0% |
+| HomePage (User view) | 🔶 | 0% |
 | Routing | 🔶 | 40% |
 | Working Navbar | 🔶 | 60% |
+| Footer | 🔶 | 0% |
 | React Project Set Up | ✅ | 100% |
 | Configure Backend with Database | ✅ | 100% |
 | CI Pipeline for Spring backend | 🔶 | 90% |
