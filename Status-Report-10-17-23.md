@@ -39,10 +39,10 @@ Done with project initial setup, got started with login screen, Restaurant APIs 
 The team will continue with the development of the customer and restaurant screens, creating the necessary APIs for them, Adding User Authentication and Authorization, finalizing the logic for making reservations and ordering food feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
-- Wrap up Login Screen
-- Get started with restaurant screen
+- Wrap up Home page (Restaurant search)
+- Connect restaurant search with API based on the user's query
+- Continue working on login page
 - Create APIs for login screen, user authentication and authorization
-- Add any necessary Restaurant APIs
 
 
 ## Individual Team Member Status:
