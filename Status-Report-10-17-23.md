@@ -24,9 +24,10 @@
 | Routing | 🔶 | 40% |
 | Working Navbar | 🔶 | 60% |
 | Footer | 🔶 | 0% |
+| Restaurant Search by ZipCode E2E Flow | 🔶 | 50% |
 | React Project Set Up | ✅ | 100% |
 | Configure Backend with Database | ✅ | 100% |
-| CI Pipeline for Spring backend | 🔶 | 90% |
+| CI Pipeline for Spring backend | ✅ | 100% |
 | Restaurants GET API for all Restaurants | ✅ | 100% |
 | AWS RDS PostgreSQL Environment Setup | ✅ | 100% |
 
@@ -51,9 +52,9 @@ The team will continue with the development of the customer and restaurant scree
     
   **Next week:** Connect API with front end, to be able to show the data based on the user's query.
 
-* **Habib**: Created AWS RDS Instance for Postgres DB; Created Restaurants GET API; Create CI Pipeline for Backend
+* **Habib**: Created AWS ElasticBeanstalk Instance for Spring Boot backend; created Restaurant Search by ZipCode API and Unit Tests, integrated with DB; created 2 mockups/wireframes for restaurant search and restaurant staff login
 
-  **Next week:** Wrap up Restaurant APIs; contribute to frontend/mockups; work on User Authentication
+  **Next week:** Work on User Authentication, contribute to frontend
 
 * **Nikhil**: Configured Backend with Postgres DB, Used Spring Data JPA/Hibernate to create entities and database tables, Created a backlog of issues, Modified architecture on Github wiki
 
