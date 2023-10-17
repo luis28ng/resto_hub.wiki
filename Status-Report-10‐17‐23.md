@@ -56,9 +56,9 @@ The team will continue with the development of the customer and restaurant scree
 
   **Next week:** Work on User Authentication, contribute to frontend
 
-* **Nikhil**: Configured Backend with Postgres DB, Used Spring Data JPA/Hibernate to create entities and database tables, Created a backlog of issues, Modified architecture on Github wiki
+* **Nikhil**: Created the restaurant staff API, working on User authentication and authorization and the business logic for searching the restaurant based on zipcode, working on unit test for get User API.
 
-  **Next week:**  Create Customer endpoints, run tests and figure the business logic for restaurant reservations and ordering food.
+  **Next week:**  Finish with the user authentication and authorization, searching restaurant logic, look into ordering food APIs and Logic.
 
 ## Past week team activities:
 
