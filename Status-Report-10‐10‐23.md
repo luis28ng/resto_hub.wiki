@@ -14,9 +14,15 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| LogIn Page | 🔶 | 40% |
-| Routing | ✅ | 100% |
-| Working (RAW) Navbar | ✅ | 100% |
+| LogIn Page | 🔶 | 30% |
+| LogIn Authentication API | 🔶 | 10% |
+| Waitress/Waiter view | 🔶 | 0% |
+| Restaurant manager view | 🔶 | 0% |
+| Bill pdf generator | 🔶 | 0% |
+| Payment page | 🔶 | 0% |
+| HomePage | 🔶 | 0% |
+| Routing | 🔶 | 40% |
+| Working Navbar | 🔶 | 60% |
 | React Project Set Up | ✅ | 100% |
 | Configure Backend with Database | ✅ | 100% |
 | CI Pipeline for Spring backend | 🔶 | 90% |
