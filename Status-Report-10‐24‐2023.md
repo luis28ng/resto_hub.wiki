@@ -61,6 +61,10 @@ The team has planned to work on two major features concurrently. First is the Ap
 
   **Next week:**  Finish with the user authentication and authorization, searching restaurant logic, look into ordering food APIs and Logic.
 
+* **Jaiminkumar**: Working on basic layout for AppUser (Manager dashboard).
+
+  **Next week:** Contribute to Making a Page for Manager Login/ Restaurant manager view, Contribute to Frontend!
+
 ## Past week team activities:
 
 Description of activities in the past week and who was involved
