@@ -20,7 +20,7 @@
 | Restaurant manager view | 🔶 | 0% |
 | Bill pdf generator | 🔶 | 0% |
 | Payment page | 🔶 | 0% |
-| HomePage (User view) | 🔶 | 25% |
+| HomePage (User view) | 🔶 | 40% |
 | Routing | 🔶 | 40% |
 | Working Navbar | 🔶 | 60% |
 | Footer | 🔶 | 0% |
@@ -49,9 +49,9 @@ The team has planned to work on two major features concurrently. First is the Ap
 
 ## Individual Team Member Status:
 
-* **Luis**: Working the fronted, creating the homepage (user view), where they will be able to search for restaurants, based on zip code.
+* **Luis**: Working the fronted, was able to create a dropdown in the restaurant search table that allows the user to see extra information on the restaurant.
     
-  **Next week:** Connect API with front end, to be able to show the data based on the user's query.
+  **Next week:** continue working on the reservation system, which includes fetching the API, based on the users request.
 
 * **Habib**: Working on business logic to implement Reservation flow.
 
