@@ -1,0 +1,76 @@
+# Project RestoHub Status Update
+# Mid Sprint 2
+# Date:  2023-10-17 - 2023-10-24
+## Major Project Feature Summary:
+
+| Status | Symbol | 
+|:--|:--|
+| Completed | ✅ |
+| In Progress | 🔶 |
+| Pending | ⛔️ |
+
+
+**Major Project Feature % completed to date**
+
+| Feature | Status | Completion Percentage |
+|:--|:--|:-- |
+| LogIn Page | 🔶 | 30% |
+| LogIn Authentication API | 🔶 | 10% |
+| Waitress/Waiter view | 🔶 | 0% |
+| Restaurant manager view | 🔶 | 0% |
+| Bill pdf generator | 🔶 | 0% |
+| Payment page | 🔶 | 0% |
+| HomePage (User view) | 🔶 | 25% |
+| Routing | 🔶 | 40% |
+| Working Navbar | 🔶 | 60% |
+| Footer | 🔶 | 0% |
+| Restaurant Search by ZipCode E2E Flow | 🔶 | 50% |
+| React Project Set Up | ✅ | 100% |
+| Configure Backend with Database | ✅ | 100% |
+| CI Pipeline for Spring backend | ✅ | 100% |
+| Restaurants GET API for all Restaurants | ✅ | 100% |
+| AWS RDS PostgreSQL Environment Setup | ✅ | 100% |
+
+
+## Current Project Status Summary:   GREEN / AMBER / RED
+
+Done with project initial setup, got started with login screen, Restaurant APIs and entities. 
+
+## Team Status Summary:
+The team has planned to work on two major features concurrently. First is the AppUser authentication and authorization flow for Restaurant Staff (Manager, Wait staff etc) login. Second, we are working to finalize the E2E flow for a customer searching for a Restaurant and making a reservation for that restaurant. We are continuing to write unit tests, working on the frontend and making necessary refactoring as our business logic changes. For now, we have not deployed the frontend, but will look at that as soon as a deliverable feature is ready.
+
+## Team Goals for the upcoming week: 
+- Create first iteration of AppUser Authentication / Login
+- Connect frontend Restaurant Reservation form modal to the backend
+- Customer shall be able to make a reservation.
+- Create APIs for login screen, user authentication and authorization
+- Create basic layout for AppUser (Manager, staff) dashboards
+
+
+## Individual Team Member Status:
+
+* **Luis**: Working the fronted, creating the homepage (user view), where they will be able to search for restaurants, based on zip code.
+    
+  **Next week:** Connect API with front end, to be able to show the data based on the user's query.
+
+* **Habib**: Working on business logic to implement Reservation flow.
+
+  **Next week:** Contribute to AppUser auth with Nikhil's guidance, contribute to frontend!
+
+* **Nikhil**: Created the restaurant staff API, working on User authentication and authorization and the business logic for searching the restaurant based on zipcode, working on unit test for get User API.
+
+  **Next week:**  Finish with the user authentication and authorization, searching restaurant logic, look into ordering food APIs and Logic.
+
+## Past week team activities:
+
+Description of activities in the past week and who was involved
+
+* Working group meeting (Luis, Nikhil, Habib, Ameya, Jaiminkumar) 10/21/2023
+* The team discussed the Sprint goals and added the necessary tickets to the project backlog and board.
+
+
+## Team Project Decisions:
+* No changes since last week
+
+## Other Comments:
+No other comments
