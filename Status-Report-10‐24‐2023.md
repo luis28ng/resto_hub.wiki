@@ -14,7 +14,7 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| LogIn Page | 🔶 | 30% |
+| LogIn Page | 🔶 | 35% |
 | LogIn Authentication API | 🔶 | 10% |
 | Waitress/Waiter view | 🔶 | 0% |
 | Restaurant manager view | 🔶 | 0% |
