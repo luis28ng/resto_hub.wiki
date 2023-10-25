@@ -57,9 +57,9 @@ The team has planned to work on two major features concurrently. First is the Ap
 
   **Next week:** Contribute to AppUser auth with Nikhil's guidance, contribute to frontend!
 
-* **Nikhil**: Created the restaurant staff API, working on User authentication and authorization and the business logic for searching the restaurant based on zipcode, working on unit test for get User API.
+* **Nikhil**: Created a login API that sends back Jwt token, Added jwt authentication and configured spring security.. Worked on some database changes, working on unit test and Swagger API documentation
 
-  **Next week:**  Finish with the user authentication and authorization, searching restaurant logic, look into ordering food APIs and Logic.
+  **Next week:** create Apis for manager screen, create Apis for ordering food APIs and Logic.
 
 * **Jaiminkumar**: Working on basic layout for AppUser (Manager dashboard).
 
