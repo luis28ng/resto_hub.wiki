@@ -58,7 +58,7 @@ The team has planned to work on two major features concurrently. First is the Ap
 
   **Next week:** Contribute to frontend, help out wherever necessary on the backend.
 
-* **Nikhil**: Worked on user authorities, Worked on some database changes, working on unit test and Swagger API documentation
+* **Nikhil**: Worked on user authorities, Implemented Swagger documentation, Worked on some database changes and working on unit test.
 
   **Next week:** create Apis for manager screen, staff screen, create Apis for ordering food APIs and Logic.
 
