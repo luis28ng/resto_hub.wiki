@@ -62,9 +62,9 @@ The team has planned to work on two major features concurrently. First is the Ap
 
   **Next week:** create Apis for manager screen, staff screen, create Apis for ordering food APIs and Logic.
 
-* **Jaiminkumar**: Working on basic layout for AppUser (Manager dashboard).
+* **Jaiminkumar**: Working on basic layout for App User (Manager dashboard).
 
-  **Next week:** Contribute to Making a Page for Manager Login/ Restaurant manager view, Contribute to Frontend!
+  **Next week:** Contributed to Making a Page for Manager Login/ Restaurant manager view, Contribute to Frontend!
 
 * **Ameya:** Updated the login logic to check hot the user role in the response and redirect the user to the relevant dashboard. Also created various dashboards for various roles.
   
