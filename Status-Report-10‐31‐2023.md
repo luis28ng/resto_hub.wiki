@@ -58,9 +58,9 @@ The team has planned to work on two major features concurrently. First is the Ap
 
   **Next week:** Contribute to frontend, help out wherever necessary on the backend.
 
-* **Nikhil**: Created a login API that sends back Jwt token, Added jwt authentication and configured spring security.. Worked on some database changes, working on unit test and Swagger API documentation
+* **Nikhil**: Worked on user authorities, Worked on some database changes, working on unit test and Swagger API documentation
 
-  **Next week:** look into front end changes for token based authentication, create Apis for manager screen, create Apis for ordering food APIs and Logic.
+  **Next week:** create Apis for manager screen, staff screen, create Apis for ordering food APIs and Logic.
 
 * **Jaiminkumar**: Working on basic layout for AppUser (Manager dashboard).
 
