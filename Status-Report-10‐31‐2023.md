@@ -66,6 +66,10 @@ The team has planned to work on two major features concurrently. First is the Ap
 
   **Next week:** Contribute to Making a Page for Manager Login/ Restaurant manager view, Contribute to Frontend!
 
+* **Ameya**:** Updated the login logic to check hot the user role in the response and redirect the user to the relevant dashboard. Also created various dashboards for various roles.
+  
+  **Next week:** Keep working on various dashboards for various roles.
+
 ## Past week team activities:
 
 Description of activities in the past week and who was involved
