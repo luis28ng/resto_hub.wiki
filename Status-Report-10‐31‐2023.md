@@ -1,6 +1,6 @@
 # Project RestoHub Status Update
-# Mid Sprint 2
-# Date:  2023-10-17 - 2023-10-24
+# End Sprint 2
+# Date:  2023-10-25 - 2023-10-31
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -14,15 +14,15 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| LogIn Page | 🔶 | 35% |
-| LogIn Authentication API | 🔶 | 10% |
-| Waitress/Waiter view | 🔶 | 0% |
-| Restaurant manager view | 🔶 | 0% |
+| LogIn Page | 🔶 | 65% |
+| LogIn Authentication API | 🔶 | 45% |
+| Waitress/Waiter view | 🔶 | 20% |
+| Restaurant manager view | 🔶 | 15% |
 | Bill pdf generator | 🔶 | 0% |
 | Payment page | 🔶 | 0% |
-| HomePage (User view) | 🔶 | 40% |
+| HomePage (User view) | 🔶 | 85% |
 | Routing | 🔶 | 40% |
-| Working Navbar | 🔶 | 60% |
+| Working Navbar | 🔶 | 70% |
 | Footer | 🔶 | 0% |
 | Reservation Query and Creation Flow | ✅ | 100% |
 | Restaurant Search by ZipCode E2E Flow | ✅ | 100% |
@@ -50,9 +50,9 @@ The team has planned to work on two major features concurrently. First is the Ap
 
 ## Individual Team Member Status:
 
-* **Luis**: Working the fronted, was able to create a dropdown in the restaurant search table that allows the user to see extra information on the restaurant.
+* **Luis**: Working the fronted, was able to connect the POST API for the reservation system. Reservation system from the customer side is fully functioning
     
-  **Next week:** continue working on the reservation system, which includes fetching the API, based on the users request.
+  **Next week:** work on private routes, that will allow the user when they login to be redirected to their specific route. Also only authenticated users should be able to access restaurant routes. 
 
 * **Habib**: Implemented Reservation POST request; updated business logic to fetch unavailable times for Reservations; enabled continuous delivery to AWS EBS
 
@@ -70,7 +70,7 @@ The team has planned to work on two major features concurrently. First is the Ap
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (Luis, Nikhil, Habib, Ameya, Jaiminkumar) 10/21/2023
+* Working group meeting (Luis, Nikhil, Habib, Ameya, Jaiminkumar) 10/25/2023
 * The team discussed the Sprint goals and added the necessary tickets to the project backlog and board.
 
 
