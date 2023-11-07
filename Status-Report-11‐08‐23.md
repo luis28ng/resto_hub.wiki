@@ -14,15 +14,15 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| LogIn Page | 🔶 | 65% |
-| LogIn Authentication API | 🔶 | 45% |
-| Waitress/Waiter view | 🔶 | 20% |
-| Restaurant manager view | 🔶 | 15% |
+| LogIn Page | 🔶 | 90% |
+| LogIn Authentication API | 🔶 | 85% |
+| Waitress/Waiter view | 🔶 | 40% |
+| Restaurant manager view | 🔶 | 20% |
 | Bill pdf generator | 🔶 | 0% |
 | Payment page | 🔶 | 0% |
-| HomePage (User view) | 🔶 | 85% |
-| Routing | 🔶 | 40% |
-| Working Navbar | 🔶 | 70% |
+| HomePage (User view) | 🔶 | 90% |
+| Routing | 🔶 | 90% |
+| Working Navbar | 🔶 | 90% |
 | Footer | 🔶 | 0% |
 | Reservation Query and Creation Flow | ✅ | 100% |
 | Restaurant Search by ZipCode E2E Flow | ✅ | 100% |
@@ -38,21 +38,22 @@
 10/31/23 status: created UserRole and Authentication framework for the backend; leveraging token based authentication for now. Enabled whitelisting and blacklisting API endpoints based on which user is accessing it. Also updated logic for Restaurant Reservation queries – reservations appear unavailable for a given time slot if and only if the capacity of the restaurant is exhausted for a given party size. Created POST request for making a Reservation. Enabled CD for the backend to AWS.
 
 ## Team Status Summary:
-The team has planned to work on two major features concurrently. First is the AppUser authentication and authorization flow for Restaurant Staff (Manager, Wait staff etc) login. Second, we are working to finalize the E2E flow for a customer searching for a Restaurant and making a reservation for that restaurant. We are continuing to write unit tests, working on the frontend and making necessary refactoring as our business logic changes. For now, we have not deployed the frontend, but will look at that as soon as a deliverable feature is ready.
+The team was able to finish the login system, now users can enter their credentials and be authenticated. Based on the user's credentials they will be redirected to their respective dashboards. Additionally, only users will credentials will be able to access certain routes. Within the restaurant structure, also certain staff members can access only certain sites.
 
 ## Team Goals for the upcoming week: 
-- Create first iteration of AppUser Authentication / Login
-- Connect frontend Restaurant Reservation form modal to the backend
-- Customer shall be able to make a reservation.
-- Create APIs for login screen, user authentication and authorization
-- Create basic layout for AppUser (Manager, staff) dashboards
+- Create Customer order view.
+- Restaurant manager should be able to add/remove/edit their staff members.
+- Create basic layout for AppUser (Manager, staff) dashboards.
+- Checked-in customers API
+- Customer Order API (PUT)
+- Work on the CSS
 
 
 ## Individual Team Member Status:
 
-* **Luis**: Working the fronted, was able to connect the POST API for the reservation system. Reservation system from the customer side is fully functioning
+* **Luis**: Working the fronted, was able to finish the private routes, change navbar rendering for different users, only users with credentials can access certain routes.
     
-  **Next week:** work on private routes, that will allow the user when they login to be redirected to their specific route. Also only authenticated users should be able to access restaurant routes. 
+  **Next week:** Continue working on the frontend, create customer order view, where waiters can add/edit/remove food items from the customers bill. And work on restaurant manager view.
 
 * **Habib**: Implemented Reservation POST request; updated business logic to fetch unavailable times for Reservations; enabled continuous delivery to AWS EBS
 
@@ -74,7 +75,7 @@ The team has planned to work on two major features concurrently. First is the Ap
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (Luis, Nikhil, Habib, Ameya, Jaiminkumar) 10/25/2023
+* Working group meeting (Luis, Nikhil, Habib, Ameya, Jaiminkumar) 11/2/2023
 * The team discussed the Sprint goals and added the necessary tickets to the project backlog and board.
 
 
