@@ -31,6 +31,8 @@
 | CI Pipeline for Spring backend | ✅ | 100% |
 | Restaurants GET API for all Restaurants | ✅ | 100% |
 | AWS RDS PostgreSQL Environment Setup | ✅ | 100% |
+| Reservation Staff View - GET Reservations for Date Range | ✅ | 100% |
+| Reservation Staff View - UPDATE Reservations for Customer Check-In | 🔶 | 50% |
 
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
@@ -55,9 +57,9 @@ The team was able to finish the login system, now users can enter their credenti
     
   **Next week:** Continue working on the frontend, create customer order view, where waiters can add/edit/remove food items from the customers bill. And work on restaurant manager view.
 
-* **Habib**: Implemented Reservation POST request; updated business logic to fetch unavailable times for Reservations; enabled continuous delivery to AWS EBS
+* **Habib**: Implemented Reservation GET for a given restaurantID and date range request; need to finish implementing Check-In feature for backend
 
-  **Next week:** Contribute to frontend, help out wherever necessary on the backend.
+  **Next week:** Wrap up check in feature for backend, deploy frontend on cloud, help out where ever needed.
 
 * **Nikhil**: Worked on user authorities, Implemented Swagger documentation, Worked on some database changes and working on unit test.
 
