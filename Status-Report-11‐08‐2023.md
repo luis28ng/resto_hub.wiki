@@ -65,9 +65,9 @@ The team was able to finish the login system, now users can enter their credenti
 
   **Next week:** create Apis for manager screen, staff screen, create Apis for ordering food APIs and Logic.
 
-* **Jaiminkumar**: Working on basic layout for App User (Manager dashboard).
+* **Jaiminkumar**: Working on Reservation table for waiter view along with Ameya.
 
-  **Next week:** Contributed to Making a Page for Manager Login/ Restaurant manager view, Contribute to Frontend!
+  **Next week:** Contributing on the dashboards for the roles and frontend part!
 
 * **Ameya:** Updated the login logic to check hot the user role in the response and redirect the user to the relevant dashboard. Also created various dashboards for various roles. Working on Reservation table for waiter view along with Jaiminkumar.
   
