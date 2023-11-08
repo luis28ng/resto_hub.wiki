@@ -65,7 +65,7 @@ The team was able to finish the login system, now users can enter their credenti
 
   **Next week:** create Apis for manager screen, staff screen, create Apis for ordering food APIs and Logic.
 
-* **Jaiminkumar**: Working on Reservation table for waiter view along with Ameya.
+* **Jaiminkumar**: Working on Reservation table for waiter view along with Luis and Ameya.
 
   **Next week:** Contributing on the dashboards for the roles and frontend part!
 
