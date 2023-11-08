@@ -61,9 +61,9 @@ The team was able to finish the login system, now users can enter their credenti
 
   **Next week:** Wrap up check in feature for backend, deploy frontend on cloud, help out where ever needed.
 
-* **Nikhil**: Worked on user authorities, Implemented Swagger documentation, Worked on some database changes and working on unit test.
+* **Nikhil**: Worked on user roles (App Owner, Manager, Staff) and the permissions for each. Created APIs to add a new manager and send back restaurant details for that manager/staff when they log in. 
 
-  **Next week:** create Apis for manager screen, staff screen, create Apis for ordering food APIs and Logic.
+  **Next week:** Work on the UI, email service with unique code, pdf generation, handle orders and billing.
 
 * **Jaiminkumar**: Working on Reservation table for waiter view along with Luis and Ameya.
 
