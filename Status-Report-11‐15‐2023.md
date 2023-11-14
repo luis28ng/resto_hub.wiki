@@ -56,9 +56,9 @@ The team has been able to create several API's that create/edit/remove menu item
     
   **Next week:** Continue working on the frontend, assist with the customer order view, work on the CSS, and do some refactoring. 
 
-* **Habib**: Implemented Reservation GET for a given restaurantID and date range request; need to finish implementing Check-In feature for backend
+* **Habib**: Finished Reservation Checkin API; Implement ReCaptcha on the Reservation flow; clean up workflows for separate branches; fix bug for date
 
-  **Next week:** Wrap up check in feature for backend, deploy frontend on cloud, help out where ever needed.
+  **Next week:** Contribute to frontend, deploy frontend to AWS
 
 * **Nikhil**: Worked on user roles (App Owner, Manager, Staff) and the permissions for each. Created APIs to add a new manager and send back restaurant details for that manager/staff when they log in. 
 
