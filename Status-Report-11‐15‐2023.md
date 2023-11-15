@@ -14,18 +14,20 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| LogIn Page | 🔶 | 90% |
-| LogIn Authentication API | 🔶 | 85% |
+| LogIn Page | ✅ | 100% |
+| LogIn Authentication API | 🔶 | 95% |
 | Waitress/Waiter view | 🔶 | 40% |
 | Restaurant manager view | 🔶 | 80% |
-| Bill pdf generator | 🔶 | 70% |
+| Bill pdf generator | 🔶 | 80% |
 | Payment page | 🔶 | 0% |
 | HomePage (User view) | 🔶 | 90% |
 | Routing | 🔶 | 90% |
 | Working Navbar | 🔶 | 90% |
-| Footer | 🔶 | 0% |
 | Reservation Query and Creation Flow | ✅ | 100% |
 | Restaurant Search by ZipCode E2E Flow | ✅ | 100% |
+| Integrate Email Service for Communication | ✅ | 100% |
+| Placing Food Order | 🔶 | 80% |
+| Producing Final Bill | 🔶 | 80% |
 | React Project Set Up | ✅ | 100% |
 | Configure Backend with Database | ✅ | 100% |
 | CI Pipeline for Spring backend | ✅ | 100% |
@@ -60,9 +62,9 @@ The team has been able to create several API's that create/edit/remove menu item
 
   **Next week:** Contribute to frontend, deploy frontend to AWS
 
-* **Nikhil**: Worked on user roles (App Owner, Manager, Staff) and the permissions for each. Created APIs to add a new manager and send back restaurant details for that manager/staff when they log in. 
+* **Nikhil**: Finished these items: email service with unique code, pdf generation, handle menu items, orders and billing.
 
-  **Next week:** Work on the UI, email service with unique code, pdf generation, handle orders and billing.
+  **Next week:** Work on the UI, look into payment methods.
 
 * **Jaiminkumar**: Working on Reservation table for waiter view along with Luis and Ameya.
 
