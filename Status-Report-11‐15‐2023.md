@@ -15,27 +15,26 @@
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
 | LogIn Page | ✅ | 100% |
-| LogIn Authentication API | 🔶 | 95% |
-| Waitress/Waiter view | 🔶 | 40% |
-| Restaurant manager view | 🔶 | 80% |
-| Bill pdf generator | 🔶 | 80% |
-| Payment page | 🔶 | 0% |
-| HomePage (User view) | 🔶 | 90% |
-| Routing | 🔶 | 90% |
-| Working Navbar | 🔶 | 90% |
+| LogIn Authentication API |✅ | 100% |
 | Reservation Query and Creation Flow | ✅ | 100% |
 | Restaurant Search by ZipCode E2E Flow | ✅ | 100% |
 | Integrate Email Service for Communication | ✅ | 100% |
-| Placing Food Order | 🔶 | 80% |
-| Producing Final Bill | 🔶 | 80% |
-| React Project Set Up | ✅ | 100% |
 | Configure Backend with Database | ✅ | 100% |
 | CI Pipeline for Spring backend | ✅ | 100% |
 | Restaurants GET API for all Restaurants | ✅ | 100% |
 | AWS RDS PostgreSQL Environment Setup | ✅ | 100% |
 | Reservation Staff View - GET Reservations for Date Range | ✅ | 100% |
+| User Authorization | 🔶 |95% |
+| Restaurant manager view | 🔶 | 80% |
+| Bill pdf generator | 🔶 | 80% |
 | Reservation Staff View - UPDATE Reservations for Customer Check-In | 🔶 | 50% |
-
+| Placing Food Order | 🔶 | 80% |
+| Producing Final Bill | 🔶 | 80% |
+| HomePage (User view) | 🔶 | 90% |
+| Routing | 🔶 | 90% |
+| Working Navbar | 🔶 | 90% |
+| Payment page | 🔶 | 0% |
+| Waitress/Waiter view | 🔶 | 40% |
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
