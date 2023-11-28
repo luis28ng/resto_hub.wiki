@@ -27,14 +27,14 @@
 | User Authorization | 🔶 |95% |
 | Restaurant manager view | 🔶 | 80% |
 | Bill pdf generator | 🔶 | 80% |
-| Reservation Staff View - UPDATE Reservations for Customer Check-In | 🔶 | 70% |
+| Reservation Staff View - UPDATE Reservations for Customer Check-In | 🔶 | 75% |
 | Placing Food Order | 🔶 | 80% |
 | Producing Final Bill | 🔶 | 80% |
 | HomePage (User view) | 🔶 | 90% |
 | Routing | 🔶 | 90% |
 | Working Navbar | 🔶 | 90% |
 | Payment page | 🔶 | 0% |
-| Waitress/Waiter view | 🔶 | 40% |
+| Waitress/Waiter view | 🔶 | 80% |
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
