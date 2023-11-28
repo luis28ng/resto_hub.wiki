@@ -68,9 +68,9 @@ The team was able to finish most of the backend stuff, while also work on the cu
 
   **Next week:** Contributing on the dashboards for the roles and frontend part!
 
-* **Ameya:** Updated the login logic to check hot the user role in the response and redirect the user to the relevant dashboard. Also created various dashboards for various roles. Working on Reservation table for waiter view along with Jaiminkumar.
+* **Ameya:** Factored out the authServices to help in separation of concerns and make it easier to integrate other auth services in the future. Also updated the staffdashboard to handle checked-in customers and orders. This is implemented via a CustomerTable that allows to view customers, add, edit and cancel orders along with Jaiminkumar.
   
-  **Next week:** Keep working on various dashboards for various roles.
+  **Next week:** Keep working on Refactoring code and work on pdf generation of orders.
 
 ## Past week team activities:
 
