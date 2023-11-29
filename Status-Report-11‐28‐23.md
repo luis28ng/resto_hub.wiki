@@ -56,9 +56,9 @@ The team was able to finish most of the backend stuff, while also work on the cu
     
   **Next week:** Continue working on the frontend, continue refactoring, and deploy the application
 
-* **Habib**: Finished Reservation Checkin API; Implement ReCaptcha on the Reservation flow; clean up workflows for separate branches; fix bug for date
+* **Habib**: Thanksgiving week; didn't do much
 
-  **Next week:** Contribute to frontend, deploy frontend to AWS
+  **Next week:** Deploy frontend to AWS **this week!**, E2E testing and refactoring
 
 * **Nikhil**: Finished these items: email service with unique code, pdf generation, handle menu items, orders and billing.
 
