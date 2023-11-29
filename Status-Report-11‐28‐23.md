@@ -60,9 +60,9 @@ The team was able to finish most of the backend stuff, while also work on the cu
 
   **Next week:** Deploy frontend to AWS **this week!**, E2E testing and refactoring
 
-* **Nikhil**: Finished these items: email service with unique code, pdf generation, handle menu items, orders and billing.
+* **Nikhil**: Looking into UI and payment methods.
 
-  **Next week:** Work on the UI, look into payment methods.
+  **Next week:** Finish the pending work and write more backend tests.
 
 * **Jaiminkumar**: The authServices have undergone a refactoring process to enhance the division of concerns, facilitating seamless integration of additional authentication services in the future. Furthermore, significant improvements have been applied to the staffdashboard to efficiently manage checked-in customers and orders. This enhancement is realized through the utilization of a CustomerTable, empowering users to not only observe customer details but also to effortlessly initiate, modify, and cancel orders, all orchestrated in conjunction with Ameya.
 
