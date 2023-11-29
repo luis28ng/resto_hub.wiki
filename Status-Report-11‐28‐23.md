@@ -64,9 +64,9 @@ The team was able to finish most of the backend stuff, while also work on the cu
 
   **Next week:** Work on the UI, look into payment methods.
 
-* **Jaiminkumar**: Working on Reservation table for waiter view along with Luis and Ameya.
+* **Jaiminkumar**: The authServices have undergone a refactoring process to enhance the division of concerns, facilitating seamless integration of additional authentication services in the future. Furthermore, significant improvements have been applied to the staffdashboard to efficiently manage checked-in customers and orders. This enhancement is realized through the utilization of a CustomerTable, empowering users to not only observe customer details but also to effortlessly initiate, modify, and cancel orders, all orchestrated in conjunction with Ameya.
 
-  **Next week:** Contributing on the dashboards for the roles and frontend part!
+  **Next week:** Working with ameya on refactoring the code.
 
 * **Ameya:** Factored out the authServices to help in separation of concerns and make it easier to integrate other auth services in the future. Also updated the staffdashboard to handle checked-in customers and orders. This is implemented via a CustomerTable that allows to view customers, add, edit and cancel orders along with Jaiminkumar.
   
