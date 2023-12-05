@@ -55,9 +55,9 @@ Backend changes were made to acomodate the needs of the frontend for the Custome
     
   **Next week:** n/a
 
-* **Habib**: Thanksgiving week; didn't do much
+* **Habib**: Refactored some UI aspects; set up S3 for deployment of UI; work on css changes
 
-  **Next week:** Deploy frontend to AWS **this week!**, E2E testing and refactoring
+  **Next week:** N/A
 
 * **Nikhil**: Looking into UI and payment methods.
 
