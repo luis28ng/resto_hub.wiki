@@ -33,7 +33,7 @@
 | HomePage (User view) | ✅ | 100% |
 | Routing | ✅ | 100% |
 | Working Navbar | ✅ | 100% |
-| Payment page | 🔶 | 0% |
+| Payment feature | ✅ | 100% |
 | Waitress/Waiter view | 🔶 | 80% |
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
