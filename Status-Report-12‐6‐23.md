@@ -27,14 +27,14 @@
 | User Authorization | ✅ | 100% |
 | Restaurant manager view | ✅ | 100% |
 | Bill pdf generator | 🔶 | 80% |
-| Reservation Staff View - UPDATE Reservations for Customer Check-In | 🔶 | 75% |
-| Placing Food Order | 🔶 | 80% |
+| Reservation Staff View - UPDATE Reservations for Customer Check-In | 🔶 | 80% |
+| Placing Food Order | 🔶 | 85% |
 | Producing Final Bill | 🔶 | 80% |
 | HomePage (User view) | ✅ | 100% |
 | Routing | ✅ | 100% |
 | Working Navbar | ✅ | 100% |
 | Payment feature | ✅ | 100% |
-| Waitress/Waiter view | 🔶 | 80% |
+| Waitress/Waiter view | 🔶 | 85% |
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
 
@@ -67,9 +67,9 @@ Backend changes were made to acomodate the needs of the frontend for the Custome
 
   **Next week:** I been Working with ameya on refactoring the code.
 
-* **Ameya:** worked on the client order dashboard, as well as bug fixes together with Jaiminkumar.
+* **Ameya:** Worked on the Customer Order Dashboard, as well as bug fixes faced together with Jaiminkumar.
   
-  **Next week:** Was working on Refactoring code and work on pdf generation of orders.
+  **Next week:** N/A
 
 ## Past week team activities:
 
