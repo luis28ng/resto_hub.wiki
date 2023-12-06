@@ -59,9 +59,9 @@ Backend changes were made to acomodate the needs of the frontend for the Custome
 
   **Next week:** N/A
 
-* **Nikhil**: Looking into UI and payment methods.
+* **Nikhil**: Worked on UI and finished integrating payment method.
 
-  **Next week:** Finish the pending work and write more backend tests.
+  **Next week:** N/A
 
 * **Jaiminkumar**: I was working on customer order dashboard and also fixing bugs encountered along with ameya.
 
