@@ -63,13 +63,13 @@ Backend changes were made to acomodate the needs of the frontend for the Custome
 
   **Next week:** Finish the pending work and write more backend tests.
 
-* **Jaiminkumar**: The authServices have undergone a refactoring process to enhance the division of concerns, facilitating seamless integration of additional authentication services in the future. Furthermore, significant improvements have been applied to the staffdashboard to efficiently manage checked-in customers and orders. This enhancement is realized through the utilization of a CustomerTable, empowering users to not only observe customer details but also to effortlessly initiate, modify, and cancel orders, all orchestrated in conjunction with Ameya.
+* **Jaiminkumar**: I was working on customer order dashboard and also fixing bugs encountered along with ameya.
 
-  **Next week:** Working with ameya on refactoring the code.
+  **Next week:** I been Working with ameya on refactoring the code.
 
-* **Ameya:** Factored out the authServices to help in separation of concerns and make it easier to integrate other auth services in the future. Also updated the staffdashboard to handle checked-in customers and orders. This is implemented via a CustomerTable that allows to view customers, add, edit and cancel orders along with Jaiminkumar.
+* **Ameya:** worked on the client order dashboard, as well as bug fixes together with Jaiminkumar.
   
-  **Next week:** Keep working on Refactoring code and work on pdf generation of orders.
+  **Next week:** Was working on Refactoring code and work on pdf generation of orders.
 
 ## Past week team activities:
 
